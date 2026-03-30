@@ -1,4 +1,4 @@
-# Benchmarking the AI-based diagnostic potential of plasma proteomics for neurodegenerative disease in 17,187 people
+# A deep joint-learning proteomics model for diagnosis of six conditions associated with dementia
 
 ---
 
@@ -6,7 +6,8 @@
 
 ---
 
-- An, L., Pichet Binette, A., Hristovska, I., Vilkaite, G., Xiao, Y., Smets, B., ... & Vogel J.W., (2025) [Benchmarking the AI-based diagnostic potential of plasma proteomics for neurodegenerative disease in 17,187 people](https://doi.org/10.1101/2025.06.27.25330344), MedRxiv.
+- An, L., Pichet Binette, A., Hristovska, I., Vilkaite, G., Xiao, Y., Smets, B., ... & Vogel J.W., (2026) [A deep joint-learning proteomics model
+for diagnosis of six conditions associated with dementia](https://doi.org/10.1038/s41591-026-04303-y), Nature Medicine.
 
 ## Background
 
